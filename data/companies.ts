@@ -3,6 +3,8 @@ export const CompaniesList = [
     name: "Tivora Electronics",
     slug: "tivora",
     logo: "/companies/tivora.jpeg",
+    category: "core",
+    status: "Live",
     description:
       "Electronics and smart solutions focused on reliability, performance, and modern design.",
     href: "https://tivoraelectronics.com/",
@@ -11,6 +13,8 @@ export const CompaniesList = [
     name: "Lutrix IT Services",
     slug: "lutrix",
     logo: "/companies/lutrix.jpeg",
+    category: "core",
+    status: "Flagship",
     description:
       "IT services and digital transformation for growing businesses.",
     overview:
@@ -42,6 +46,8 @@ export const CompaniesList = [
     name: "Nazmi Boutique",
     slug: "nazmi-boutique",
     logo: "/companies/nazmi-boutique.jpeg",
+    category: "ventures",
+    status: "Live",
     description:
       "Fashion and lifestyle boutique with curated collections.",
     href: "https://www.nazmiboutique.com/",
@@ -50,6 +56,8 @@ export const CompaniesList = [
     name: "Spice Cora",
     slug: "spice-cora",
     logo: "/companies/spice-cora.jpeg",
+    category: "ventures",
+    status: "Growing",
     description:
       "Spices and culinary essentials with authentic flavors.",
   },
@@ -57,6 +65,8 @@ export const CompaniesList = [
     name: "Kshopify",
     slug: "kshopify",
     logo: "/images/kshopify.png",
+    category: "core",
+    status: "Growing",
     description:
       "E-commerce solutions and storefront experiences built for scale.",
   },];

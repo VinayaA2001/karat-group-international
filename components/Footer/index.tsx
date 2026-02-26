@@ -5,9 +5,9 @@ import { FaInstagram, FaWhatsapp, FaFacebookF, FaLinkedinIn } from "react-icons/
 
 const Footer = () => {
   return (
-    <footer className="bg-ink text-white">
-      <div className="max-w-6xl mx-auto px-6 pt-16">
-        <div className="rounded-3xl bg-gradient-to-r from-accent to-accent-2 p-8 md:p-12 shadow-lift">
+    <footer className="bg-gradient-to-b from-[#121212] via-[#0c0c0c] to-[#070707] text-white">
+      <div className="max-w-6xl mx-auto px-6 pt-20">
+        <div className="rounded-3xl border border-white/20 bg-gradient-to-r from-accent to-accent-2 p-8 md:p-12 shadow-lift">
           <div className="grid gap-6 md:grid-cols-[1.4fr,0.6fr] items-center">
             <div>
               <div className="text-xs uppercase tracking-[0.4em] text-white/80">
@@ -23,7 +23,7 @@ const Footer = () => {
             <div className="flex md:justify-end">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-full bg-white text-ink px-6 py-3 font-semibold shadow-card hover:shadow-lift transition"
+                className="inline-flex items-center justify-center rounded-full bg-white text-ink px-6 py-3 font-semibold shadow-card hover:shadow-lift transition hover:-translate-y-0.5"
               >
                 Start a project
               </Link>
@@ -34,11 +34,11 @@ const Footer = () => {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4 mt-12 pb-12 border-b border-white/10">
           <div>
             <div className="flex items-center gap-3">
-              <div className="h-12 w-12 rounded-full bg-white/10 border border-white/20 flex items-center justify-center overflow-hidden">
-                <img src="/logos/klogo.webp" className="h-8 w-8 rounded-full rounded-full object-cover" alt="logo" />
+              <div className="h-12 w-12 rounded-full bg-white/95 border border-white/20 flex items-center justify-center overflow-hidden shadow-sm">
+                <img src="/logos/klogo.webp" className="h-8 w-8 rounded-full object-contain" alt="logo" />
               </div>
               <div>
-                <div className="font-semibold">The K Group</div>
+                <div className="font-semibold text-white">The K Group</div>
                 <div className="text-[11px] tracking-[0.35em] text-white/60">BUSINESS GROUP</div>
               </div>
             </div>
@@ -51,7 +51,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition"
+                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
               >
                 <FaInstagram className="text-[16px]" />
               </a>
@@ -60,7 +60,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition"
+                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
               >
                 <FaWhatsapp className="text-[16px]" />
               </a>
@@ -69,7 +69,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition"
+                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
               >
                 <FaFacebookF className="text-[16px]" />
               </a>
@@ -78,7 +78,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition"
+                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
               >
                 <FaLinkedinIn className="text-[16px]" />
               </a>

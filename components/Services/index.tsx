@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ServicesList } from "@/data/services";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 
 const Services = () => {
   const sliderRef = useRef<HTMLDivElement | null>(null);
@@ -31,7 +32,7 @@ const Services = () => {
           return;
         }
         scrollByCard(1);
-      }, 900);
+      }, 2000);
     };
 
     const stop = () => {
@@ -60,35 +61,35 @@ const Services = () => {
   }, []);
 
   return (
-    <section className="bg-gradient-to-b from-background to-white" id="services">
-      <div className="max-w-6xl mx-auto px-6 py-20">
+    <section className="bg-gradient-to-b from-white via-background/40 to-white" id="services">
+      <div className="max-w-6xl mx-auto px-6 py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <div className="section-title mb-4">SERVICES</div>
             <h2 className="text-4xl md:text-5xl font-display text-ink">
-              Capabilities that scale with you.
+              Capabilities Built for Growth.
             </h2>
             <p className="mt-4 text-text-secondary max-w-xl">
-              From strategy to execution, we bring clarity and craft across digital, retail,
-              and operational experiences.
+              From strategy through delivery, we build practical solutions that improve
+              performance, customer experience, and operational efficiency.
             </p>
           </div>
           <div className="flex items-center gap-3">
             <button
               type="button"
               onClick={() => scrollByCard(-1)}
-              className="hidden lg:inline-flex items-center justify-center h-11 w-11 rounded-full border border-border bg-white text-ink hover:bg-sand transition"
+              className="hidden lg:inline-flex items-center justify-center h-11 w-11 rounded-full border border-border bg-white text-ink hover:bg-sand transition shadow-sm"
               aria-label="Scroll services left"
             >
-              ?
+              <ArrowLeft className="h-4 w-4" />
             </button>
             <button
               type="button"
               onClick={() => scrollByCard(1)}
-              className="hidden lg:inline-flex items-center justify-center h-11 w-11 rounded-full border border-border bg-white text-ink hover:bg-sand transition"
+              className="hidden lg:inline-flex items-center justify-center h-11 w-11 rounded-full border border-border bg-white text-ink hover:bg-sand transition shadow-sm"
               aria-label="Scroll services right"
             >
-              ?
+              <ArrowRight className="h-4 w-4" />
             </button>
             <Link href="/services" className="button-ghost">
               View all services
@@ -98,31 +99,32 @@ const Services = () => {
 
         <div
           ref={sliderRef}
-          className="mt-10 flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4"
+          className="hero-slider mt-10 flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4"
         >
           {ServicesList.map((service, index) => (
             <Link
               key={service.slug}
               href={`/services/${service.slug}`}
               data-service-card
-              className="group relative snap-start shrink-0 min-w-[180px] sm:min-w-[210px] lg:min-w-[calc((100%-72px)/4)] xl:min-w-[calc((100%-72px)/4)] overflow-hidden rounded-2xl border border-border bg-white shadow-card transition hover:-translate-y-1 hover:shadow-lift service-card"
+              className="group relative snap-start shrink-0 min-w-[240px] sm:min-w-[280px] lg:min-w-[calc((100%-72px)/4)] xl:min-w-[calc((100%-72px)/4)] overflow-hidden rounded-2xl border border-border bg-white/95 shadow-card transition hover:-translate-y-1 hover:shadow-lift service-card"
               style={{ animationDelay: `${index * 80}ms` }}
             >
-              <div className="h-40 overflow-hidden">
+              <div className="h-44 overflow-hidden">
                 <img
                   src={service.image}
                   alt={service.title}
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
               </div>
-              <div className="p-3">
-                <div className="text-base font-semibold text-ink group-hover:text-accent transition">
+              <div className="p-4">
+                <div className="text-lg font-semibold leading-snug text-ink group-hover:text-accent transition">
                   {service.title}
                 </div>
-                <p className="mt-2 text-sm text-text-secondary leading-relaxed">
-                  {service.description}
+                <p className="mt-2 text-sm text-text-secondary leading-relaxed min-h-[64px]">
+                  {service.description.slice(0, 120)}
+                  {service.description.length > 120 ? "..." : ""}
                 </p>
-                <div className="mt-3 text-xs uppercase tracking-[0.2em] text-text-secondary">
+                <div className="mt-4 text-xs uppercase tracking-[0.2em] text-text-secondary">
                   Learn more
                 </div>
               </div>

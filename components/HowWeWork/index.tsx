@@ -1,26 +1,29 @@
 import React from "react";
 import Link from "next/link";
 import { WorkProcessList } from "@/data/workprocess";
+import { motion } from "framer-motion";
 
 const HowWeWork = () => {
   return (
-    <section className="bg-white" id="how-we-work">
-      <div className="max-w-6xl mx-auto px-6 py-20 grid lg:grid-cols-[1.05fr,1.3fr] gap-12">
+    <section className="relative overflow-hidden" id="how-we-work">
+      <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/slide1.webp')" }} />
+      <div className="absolute inset-0 bg-gradient-to-br from-white/88 via-white/82 to-white/76" />
+      <div className="relative max-w-6xl mx-auto px-6 py-20 grid lg:grid-cols-[1.05fr,1.3fr] gap-12">
         <div>
           <div className="section-title mb-4">WORK PROCESS</div>
           <h2 className="text-4xl md:text-5xl font-display text-ink">
-            A calm, precise process for bold outcomes.
+            Structured Execution. Measurable Outcomes.
           </h2>
-          <p className="mt-4 text-text-secondary leading-relaxed">
-            We balance strategy, design, and delivery so every engagement feels focused and
-            measurable. Clear milestones keep teams aligned and momentum steady.
+          <p className="mt-4 text-ink/85 font-medium leading-relaxed">
+            Our engagements follow a clear operating model with defined milestones, weekly
+            checkpoints, and accountable delivery across every phase.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/contact" className="button-primary">
-              Talk to us
+              Start an engagement
             </Link>
             <Link href="/services" className="button-ghost">
-              See capabilities
+              View services
             </Link>
           </div>
           <div className="mt-10 grid grid-cols-2 gap-4">
@@ -37,7 +40,14 @@ const HowWeWork = () => {
 
         <div className="space-y-6">
           {WorkProcessList.map((step, index) => (
-            <div key={step.title} className="flex gap-4">
+            <motion.div
+              key={step.title}
+              className="flex gap-4"
+              initial={{ opacity: 0, y: 70, scale: 0.98 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: false, amount: 0.38 }}
+              transition={{ duration: 0.75, ease: "easeOut", delay: index * 0.12 }}
+            >
               <div className="flex flex-col items-center">
                 <div className="h-10 w-10 rounded-full bg-ink text-white flex items-center justify-center text-sm font-semibold">
                   {String(index + 1).padStart(2, "0")}
@@ -52,7 +62,7 @@ const HowWeWork = () => {
                   {step.description}
                 </p>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>
