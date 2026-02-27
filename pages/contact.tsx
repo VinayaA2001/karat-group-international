@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { FiMapPin, FiPhone, FiMail } from "react-icons/fi";
 
 export default function Contact() {
@@ -33,7 +33,7 @@ export default function Contact() {
 
               <div className="mt-8 grid gap-4">
                 <a
-                  href="https://maps.google.com/?q=Siraj Bypass Road, Koduvally, Kerala"
+                  href="https://www.google.com/maps?gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRiPAtIBCTEyOTIxajBqNKgCA7ACAfEFck11qZdXmUE&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KS0Xwe6vXaY7MacXDReP4Pp2&daddr=Kacherimukku,+Koduvally,+Kerala+673572"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-4 rounded-2xl border border-border bg-white/70 p-4 shadow-card hover:shadow-soft transition"
@@ -44,8 +44,7 @@ export default function Contact() {
                   <div>
                     <div className="font-semibold text-ink">Office</div>
                     <p className="text-sm text-text-secondary">
-                      Siraj Bypass Road, Koduvally Bus Stand Ln, near Thanal Dialysis Centre,
-                      Kerala 673585, India
+                      Karat Group International Pvt Ltd, Bypass Road, Koduvally, 673572, India
                     </p>
                   </div>
                 </a>
@@ -127,4 +126,7 @@ export default function Contact() {
     </div>
   );
 }
+
+
+
 

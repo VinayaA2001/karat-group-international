@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import Link from "next/link";
 import { FaLinkedinIn, FaInstagram, FaFacebookF, FaTwitter } from "react-icons/fa";
 
@@ -46,7 +46,7 @@ const Footer = () => {
             </div>
             <p className="mt-5 text-white/70 text-sm leading-relaxed max-w-md">
               An integrated industrial and technology enterprise operating across
-              manufacturing, digital infrastructure, and supply chain platforms —
+              manufacturing, digital infrastructure, and supply chain platforms â€”
               engineered for scale and disciplined execution.
             </p>
 
@@ -89,8 +89,8 @@ const Footer = () => {
               Corporate Office
             </div>
             <div className="mt-6 text-white/80 text-sm leading-relaxed">
-              Siraj Bypass Road, Koduvalli <br />
-              Kozhikode, Kerala 673585 <br />
+              Karat Group International Pvt Ltd, <br />
+              Bypass Road, Koduvally, 673572 <br />
               India
             </div>
 
@@ -102,7 +102,7 @@ const Footer = () => {
             {/* Small Live Map */}
             <div className="mt-6 rounded-xl overflow-hidden border border-white/10">
               <iframe
-                src="https://www.google.com/maps?q=Koduvalli%20Kozhikode&output=embed"
+                src="https://www.google.com/maps?q=Bypass%20Road%2C%20Koduvally%2C%20673572&output=embed"
                 width="100%"
                 height="160"
                 style={{ border: 0 }}
@@ -131,6 +131,12 @@ const Footer = () => {
 };
 
 export default Footer;
+
+
+
+
+
+
 
 
 

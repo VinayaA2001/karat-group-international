@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 
 const TermsOfUsePage = () => {
   const acceptableUse = [
@@ -124,9 +124,9 @@ const TermsOfUsePage = () => {
             <div className="text-sm text-[#1c1f26]/75 leading-relaxed">
               Karat Group International Pvt. Ltd.
               <br />
-              Siraj Bypass Road, Koduvalli
+              Karat Group International Pvt Ltd,
               <br />
-              Kozhikode, Kerala 673585
+              Bypass Road, Koduvally, 673572
               <br />
               India
               <br />
@@ -143,4 +143,7 @@ const TermsOfUsePage = () => {
 };
 
 export default TermsOfUsePage;
+
+
+
 

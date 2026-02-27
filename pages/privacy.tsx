@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 
 const PrivacyPolicyPage = () => {
   const personalInfo = [
@@ -211,9 +211,9 @@ const PrivacyPolicyPage = () => {
             <div className="text-sm text-[#1c1f26]/75 leading-relaxed">
               Karat Group International Pvt. Ltd.
               <br />
-              Siraj Bypass Road, Koduvalli
+              Karat Group International Pvt Ltd,
               <br />
-              Kozhikode, Kerala 673585
+              Bypass Road, Koduvally, 673572
               <br />
               India
               <br />
@@ -230,5 +230,8 @@ const PrivacyPolicyPage = () => {
 };
 
 export default PrivacyPolicyPage;
+
+
+
 
 
