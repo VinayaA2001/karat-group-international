@@ -4,138 +4,147 @@ import { CompaniesList } from "@/data/companies";
 import { ArrowUpRight } from "lucide-react";
 import { motion } from "framer-motion";
 
-const companyGroups = [
-  {
-    key: "core",
-    title: "Core Companies",
-    description: "Primary operating companies responsible for delivery, technology, and scale.",
-  },
-  {
-    key: "ventures",
-    title: "Ventures & Brands",
-    description: "Growth ventures and consumer brands built for long-term market expansion.",
-  },
-] as const;
+const orderedSlugs = ["tivora", "nazmi-boutique", "spice-cora", "lutrix", "kshopify"];
 
-const statusClassMap: Record<string, string> = {
-  Live: "bg-red-50 text-red-700 border-red-200",
-  Flagship: "bg-zinc-100 text-zinc-700 border-zinc-300",
-  Growing: "bg-red-100 text-red-800 border-red-300",
+const tagMap: Record<string, string> = {
+  tivora: "Manufacturing & Consumer Electronics",
+  "nazmi-boutique": "Fashion & Retail",
+  "spice-cora": "FMCG & Food Products",
+  lutrix: "Digital & Enterprise Systems",
+  kshopify: "Commerce & E-commerce Infrastructure",
+};
+
+const cardVariants = {
+  hidden: { opacity: 0, y: 30 },
+  visible: { opacity: 1, y: 0 },
 };
 
 const Companies = () => {
+  const companies = orderedSlugs
+    .map((slug) => CompaniesList.find((company) => company.slug === slug))
+    .filter(Boolean);
+
   return (
-    <section className="bg-gradient-to-b from-[#f4f4f5] via-white to-[#fafafa]" id="companies">
-      <div className="max-w-6xl mx-auto px-6 py-28">
-        <div className="max-w-3xl">
-          <div className="section-title mb-4">OUR COMPANIES</div>
-          <h2 className="text-[2.1rem] md:text-[2.6rem] font-display text-ink leading-[1.18] max-w-[13ch]">
-              Our Portfolio
-          </h2>
-          <p className="mt-4 text-lg text-text-secondary max-w-2xl">
-            Building scalable companies across technology, commerce, and lifestyle.
-          </p>
-        </div>
+    <section
+      className="relative overflow-hidden bg-gradient-to-b from-[#f7f8fa] via-white to-white"
+      id="companies"
+    >
+      <motion.div
+        className="absolute inset-0"
+        aria-hidden="true"
+        style={{
+          background: "linear-gradient(135deg, #f8f9fb, #eef1f5, #f8f9fb)",
+          backgroundSize: "200% 200%",
+        }}
+        animate={{ backgroundPosition: ["0% 0%", "100% 100%", "0% 0%"] }}
+        transition={{ duration: 20, ease: "linear", repeat: Infinity }}
+      />
+      <div
+        className="absolute inset-0 opacity-[0.03]"
+        aria-hidden="true"
+        style={{
+          backgroundImage:
+            "repeating-linear-gradient(135deg, rgba(0,0,0,0.35) 0px, rgba(0,0,0,0.35) 1px, transparent 1px, transparent 12px)",
+        }}
+      />
+      <motion.div
+        className="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-[#c62828]/10 blur-3xl"
+        aria-hidden="true"
+        animate={{ y: [0, 24, 0], x: [0, 12, 0] }}
+        transition={{ duration: 26, ease: "easeInOut", repeat: Infinity }}
+      />
+      <motion.div
+        className="absolute top-16 -right-24 h-80 w-80 rounded-full bg-[#9aa3b2]/12 blur-3xl"
+        aria-hidden="true"
+        animate={{ y: [0, -18, 0], x: [0, -10, 0] }}
+        transition={{ duration: 28, ease: "easeInOut", repeat: Infinity }}
+      />
+      <motion.div
+        className="absolute bottom-0 left-1/3 h-96 w-96 -translate-x-1/2 rounded-full bg-[#6b7c93]/8 blur-3xl"
+        aria-hidden="true"
+        animate={{ y: [0, 20, 0] }}
+        transition={{ duration: 30, ease: "easeInOut", repeat: Infinity }}
+      />
 
-        <div className="mt-10 space-y-10">
-          {companyGroups.map((group) => {
-            const items = CompaniesList.filter((company) => company.category === group.key);
-            if (!items.length) return null;
+      <div className="relative max-w-6xl mx-auto px-6 py-24">
+        <div className="rounded-3xl border border-border/70 bg-white/80 px-6 py-10 shadow-[0_25px_60px_rgba(20,24,32,0.08)] backdrop-blur">
+          <div className="max-w-3xl">
+            <div className="section-title mb-4">OPERATING COMPANIES</div>
+            <h2 className="text-4xl md:text-5xl font-display text-[#1c1f26]">
+              Companies Driving the Karat Group Ecosystem
+            </h2>
+            <p className="mt-4 text-base md:text-lg text-[#1c1f26]/80 max-w-2xl">
+              Karat Group International operates diversified business divisions across manufacturing, retail, FMCG,
+              technology, and digital commerce, unified by structured governance, shared infrastructure, and scalable
+              execution systems.
+            </p>
+          </div>
 
-            return (
-              <div key={group.key}>
-                <div className="mb-4">
-                  <div className="text-sm font-semibold text-ink">{group.title}</div>
-                  <div className="text-sm text-text-secondary mt-1">{group.description}</div>
-                </div>
-
-                <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                  {items.map((company, index) => {
-                    const isExternal = Boolean(company.href);
-                    const href = company.href ?? `/companies/${company.slug}`;
-                    const statusClass = statusClassMap[company.status ?? "Growing"] ?? statusClassMap.Growing;
-                    const cardContent = (
-                      <>
-                        <div className="flex items-start justify-between gap-3">
-                          <div className="flex items-center gap-4">
-                            <div className="h-14 w-14 rounded-full bg-white border border-border shadow-card flex items-center justify-center overflow-hidden">
-                              <img
-                                src={company.logo}
-                                alt={company.name}
-                                className="h-10 w-10 rounded-full object-cover"
-                              />
-                            </div>
-                            <div>
-                              <div className="text-lg font-semibold text-ink group-hover:text-accent transition">
-                                {company.name}
-                              </div>
-                              <div className="text-xs uppercase tracking-[0.22em] text-text-secondary mt-1">
-                                {company.slug.replace(/-/g, " ")}
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            className={`rounded-full border px-2.5 py-1 text-[11px] font-semibold whitespace-nowrap ${statusClass}`}
-                          >
-                            {company.status}
-                          </div>
+          <div className="mt-10">
+            <motion.div
+              className="grid gap-6 md:grid-cols-2 lg:grid-cols-3"
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: false, amount: 0.3 }}
+              transition={{ staggerChildren: 0.1 }}
+            >
+              {companies.map((company) => {
+                if (!company) return null;
+                const isExternal = Boolean(company.href);
+                const href = company.href ?? `/companies/${company.slug}`;
+                const tag = tagMap[company.slug] ?? "Operating Division";
+                const card = (
+                  <div className="group relative overflow-hidden rounded-2xl border border-border bg-white p-6 shadow-card transition duration-300 hover:-translate-y-2 hover:shadow-lift hover:ring-1 hover:ring-[#c62828]/15">
+                    <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-r from-[#c62828]/10 via-[#f5f1ef] to-[#9aa3b2]/10" />
+                    <div className="relative flex items-center gap-4">
+                      <div className="h-16 w-16 rounded-2xl bg-white border border-border shadow-md flex items-center justify-center overflow-hidden transition group-hover:scale-[1.03]">
+                        <img
+                          src={company.logo}
+                          alt={company.name}
+                          className="h-12 w-12 rounded-full object-cover"
+                        />
+                      </div>
+                      <div>
+                        <div className="text-lg font-semibold text-[#1c1f26]">{company.name}</div>
+                        <div className="mt-1 text-xs uppercase tracking-[0.22em] text-[#1c1f26]/55">
+                          {company.slug.replace(/-/g, " ")}
                         </div>
+                      </div>
+                    </div>
+                    <div className="relative mt-5 inline-flex rounded-full border border-[#c62828]/25 bg-[#c62828]/10 px-3 py-1 text-xs font-semibold text-[#c62828]">
+                      {tag}
+                    </div>
+                    <p className="mt-4 text-sm text-[#1c1f26]/70 leading-relaxed min-h-[72px]">
+                      {company.description}
+                    </p>
+                    <div className="mt-5 pt-4 border-t border-border/80 flex items-center justify-between">
+                      <div className="text-xs uppercase tracking-[0.2em] text-[#1c1f26]/55">
+                        {isExternal ? "Website" : "Profile"}
+                      </div>
+                      <div className="inline-flex items-center gap-1 text-sm font-semibold text-[#1c1f26] transition group-hover:translate-x-0.5">
+                        {isExternal ? "Visit site" : "View profile"}
+                        <ArrowUpRight className="h-4 w-4" />
+                      </div>
+                    </div>
+                  </div>
+                );
 
-                        <p className="mt-4 text-sm text-text-secondary leading-relaxed min-h-[64px]">
-                          {company.description}
-                        </p>
-
-                        <div className="mt-5 pt-4 border-t border-border/80 flex items-center justify-between">
-                          <div className="text-xs uppercase tracking-[0.2em] text-text-secondary">
-                            {isExternal ? "Website" : "Profile"}
-                          </div>
-                          <div className="inline-flex items-center gap-1 text-sm font-semibold text-ink">
-                            {isExternal ? "Visit site" : "View profile"}
-                            <ArrowUpRight className="h-4 w-4" />
-                          </div>
-                        </div>
-                      </>
-                    );
-
-                    if (isExternal) {
-                      return (
-                        <motion.a
-                          key={company.slug}
-                          href={href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="group rounded-3xl border border-border bg-white p-6 shadow-card hover:shadow-lift hover:-translate-y-1 transition cursor-pointer"
-                          initial={{ opacity: 0, y: 70, scale: 0.98 }}
-                          whileInView={{ opacity: 1, y: 0 }}
-                          viewport={{ once: false, amount: 0.38 }}
-                          transition={{ duration: 0.75, ease: "easeOut", delay: index * 0.12 }}
-                        >
-                          {cardContent}
-                        </motion.a>
-                      );
-                    }
-
-                    return (
-                      <motion.div
-                        key={company.slug}
-                        initial={{ opacity: 0, y: 70, scale: 0.98 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: false, amount: 0.38 }}
-                        transition={{ duration: 0.75, ease: "easeOut", delay: index * 0.12 }}
-                      >
-                        <Link
-                          href={href}
-                          className="group block rounded-3xl border border-border bg-white p-6 shadow-card hover:shadow-lift hover:-translate-y-1 transition cursor-pointer"
-                        >
-                          {cardContent}
-                        </Link>
-                      </motion.div>
-                    );
-                  })}
-                </div>
-              </div>
-            );
-          })}
+                return (
+                  <motion.div key={company.slug} variants={cardVariants} transition={{ duration: 0.6 }}>
+                    {isExternal ? (
+                      <a href={href} target="_blank" rel="noopener noreferrer" className="group block">
+                        {card}
+                      </a>
+                    ) : (
+                      <Link href={href} className="group block">
+                        {card}
+                      </Link>
+                    )}
+                  </motion.div>
+                );
+              })}
+            </motion.div>
+          </div>
         </div>
       </div>
     </section>
@@ -143,3 +152,4 @@ const Companies = () => {
 };
 
 export default Companies;
+

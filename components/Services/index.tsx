@@ -65,13 +65,13 @@ const Services = () => {
       <div className="max-w-6xl mx-auto px-6 py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <div className="section-title mb-4">SERVICES</div>
+            <div className="section-title mb-4">OUR CAPABILITIES</div>
             <h2 className="text-4xl md:text-5xl font-display text-ink">
-              Capabilities Built for Growth.
+              Integrated Enterprise Capabilities.
             </h2>
             <p className="mt-4 text-text-secondary max-w-xl">
-              From strategy through delivery, we build practical solutions that improve
-              performance, customer experience, and operational efficiency.
+              We operate across manufacturing, technology, supply chain systems, and strategic infrastructure - building
+              scalable business ecosystems with disciplined execution and measurable performance.
             </p>
           </div>
           <div className="flex items-center gap-3">
@@ -137,10 +137,3 @@ const Services = () => {
 };
 
 export default Services;
-
-
-
-
-
-
-

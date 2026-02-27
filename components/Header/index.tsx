@@ -16,11 +16,11 @@ const Header = () => {
               <img
                 src="/logos/klogo.webp"
                 className="h-8 w-8 object-contain"
-                alt="The K Group logo"
+                alt="THE KARAT GROUP INTERNATIONAL logo"
               />
             </div>
             <div className="flex flex-col">
-              <span className="text-lg font-bold text-gray-900 tracking-tight leading-none">K GROUP</span>
+              <span className="text-lg font-bold text-gray-900 tracking-tight leading-none">THE KARAT GROUP INTERNATIONAL</span>
               <span className="text-[11px] text-gray-500 mt-1">Business Consulting</span>
             </div>
           </Link>

@@ -1,141 +1,138 @@
 import React from "react";
 import Link from "next/link";
-import { MenuItems } from "@/data/header";
-import { FaInstagram, FaWhatsapp, FaFacebookF, FaLinkedinIn } from "react-icons/fa";
+import { FaLinkedinIn, FaInstagram, FaFacebookF, FaTwitter } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-b from-[#121212] via-[#0c0c0c] to-[#070707] text-white">
-      <div className="max-w-6xl mx-auto px-6 pt-20">
-        <div className="rounded-3xl border border-white/20 bg-gradient-to-r from-accent to-accent-2 p-8 md:p-12 shadow-lift">
-          <div className="grid gap-6 md:grid-cols-[1.4fr,0.6fr] items-center">
+    <footer className="bg-gradient-to-b from-[#0e0e0f] via-[#0b0b0c] to-black text-white">
+      <div className="max-w-7xl mx-auto px-6 pt-24">
+
+        {/* ===== CTA SECTION ===== */}
+        <div className="rounded-3xl bg-gradient-to-r from-red-700 via-red-600 to-red-700 p-10 md:p-14 shadow-2xl">
+          <div className="grid gap-6 md:grid-cols-[1.5fr,0.5fr] items-center">
             <div>
               <div className="text-xs uppercase tracking-[0.4em] text-white/80">
-                Ready when you are
+                READY WHEN YOU ARE
               </div>
-              <div className="mt-3 text-3xl md:text-4xl font-display text-white">
-                Let us shape the next chapter of your business.
-              </div>
-              <p className="mt-3 text-white/80 max-w-xl">
-                Share your goals and we will map the right mix of strategy, design, and delivery.
+              <h2 className="mt-3 text-3xl md:text-4xl font-semibold text-white">
+                Drive Structured Growth With Karat Group.
+              </h2>
+              <p className="mt-4 text-white/90 max-w-xl">
+                Partner with an integrated industrial and technology enterprise built for scale,
+                operational excellence, and long-term value creation.
               </p>
             </div>
-            <div className="flex md:justify-end">
+            <div className="flex justify-start md:justify-end">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-full bg-white text-ink px-6 py-3 font-semibold shadow-card hover:shadow-lift transition hover:-translate-y-0.5"
+                className="rounded-full bg-white text-black px-7 py-3 font-semibold hover:bg-black hover:text-white transition duration-300"
               >
-                Start a project
+                Start a Strategic Discussion
               </Link>
             </div>
           </div>
         </div>
 
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4 mt-12 pb-12 border-b border-white/10">
+        {/* ===== MAIN FOOTER GRID ===== */}
+        <div className="grid gap-12 lg:grid-cols-3 mt-16 pb-14 border-b border-white/10">
+
+          {/* Company Info */}
           <div>
-            <div className="flex items-center gap-3">
-              <div className="h-12 w-12 rounded-full bg-white/95 border border-white/20 flex items-center justify-center overflow-hidden shadow-sm">
-                <img src="/logos/klogo.webp" className="h-8 w-8 rounded-full object-contain" alt="logo" />
-              </div>
-              <div>
-                <div className="font-semibold text-white">The K Group</div>
-                <div className="text-[11px] tracking-[0.35em] text-white/60">BUSINESS GROUP</div>
-              </div>
+            <h3 className="text-xl font-semibold">
+              Karat Group International Pvt. Ltd.
+            </h3>
+            <div className="text-xs tracking-[0.3em] text-white/60 mt-1">
+              INTEGRATED INDUSTRIAL & TECHNOLOGY ENTERPRISE
             </div>
-            <p className="mt-4 text-white/70 text-sm leading-relaxed">
-              A unified group delivering trusted, high-impact solutions across industries.
+            <p className="mt-5 text-white/70 text-sm leading-relaxed max-w-md">
+              An integrated industrial and technology enterprise operating across
+              manufacturing, digital infrastructure, and supply chain platforms —
+              engineered for scale and disciplined execution.
             </p>
-            <div className="mt-4 flex items-center gap-3">
-              <a
-                href="https://www.instagram.com/thek_marketindia?igsh=Z3dsdW92bHExOThj"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
-              >
-                <FaInstagram className="text-[16px]" />
+
+            {/* Social Icons */}
+            <div className="flex gap-4 mt-6">
+              <a href="https://www.linkedin.com/company/the-k-group-international/posts/?feedView=all" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition">
+                <FaLinkedinIn size={14} />
               </a>
-              <a
-                href="https://wa.me/918714448040"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="WhatsApp"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
-              >
-                <FaWhatsapp className="text-[16px]" />
+              <a href="https://www.instagram.com/karatgroup_?igsh=MTAzM3dhdGRuOWltMA==" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition">
+                <FaInstagram size={14} />
               </a>
-              <a
-                href="https://facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
-              >
-                <FaFacebookF className="text-[16px]" />
+              <a href="#" className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition">
+                <FaFacebookF size={14} />
               </a>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                className="border border-white/20 rounded-full p-2 text-white/80 hover:bg-white hover:text-ink transition hover:-translate-y-0.5"
-              >
-                <FaLinkedinIn className="text-[16px]" />
+              <a href="#" className="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition">
+                <FaTwitter size={14} />
               </a>
             </div>
           </div>
 
+          {/* Navigation */}
           <div>
-            <div className="text-sm uppercase tracking-[0.3em] text-white/60">Explore</div>
-            <div className="mt-4 flex flex-col gap-3">
-              {MenuItems.map((item) => (
-                <Link key={item.menu} href={item.url} className="text-white/80 hover:text-white">
-                  {item.menu}
-                </Link>
-              ))}
+            <div className="text-sm uppercase tracking-[0.3em] text-white/60">
+              Explore
+            </div>
+            <div className="mt-6 flex flex-col gap-4 text-white/80 text-sm">
+              <Link href="/" className="hover:text-white">Home</Link>
+              <Link href="/about" className="hover:text-white">About</Link>
+              <Link href="/services" className="hover:text-white">Capabilities</Link>
+              <Link href="/companies" className="hover:text-white">Companies</Link>
+              <Link href="/leadership" className="hover:text-white">Leadership</Link>
+              <Link href="/careers" className="hover:text-white">Careers</Link>
+              <Link href="/contact" className="hover:text-white">Contact</Link>
             </div>
           </div>
 
+          {/* Office + Map */}
           <div>
-            <div className="text-sm uppercase tracking-[0.3em] text-white/60">Office</div>
-            <a
-              href="https://maps.app.goo.gl/6Yd3N1GUatZ1A2PD8"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 block text-white/80 text-sm leading-relaxed hover:text-white"
-            >
-              Siraj Bypass Road, Koduvally Bus Stand Ln, near Thanal Dialysis Centre, Koduvally,
-              Kerala 673585, India
-            </a>
-          </div>
+            <div className="text-sm uppercase tracking-[0.3em] text-white/60">
+              Corporate Office
+            </div>
+            <div className="mt-6 text-white/80 text-sm leading-relaxed">
+              Siraj Bypass Road, Koduvalli <br />
+              Kozhikode, Kerala 673585 <br />
+              India
+            </div>
 
-          <div>
-            <div className="text-sm uppercase tracking-[0.3em] text-white/60">Contact</div>
-            <div className="mt-4 flex flex-col gap-3 text-white/80">
-              <a href="tel:+918714448040" className="hover:text-white">
-                +91 87144 48040
-              </a>
-              <a href="mailto:shinuirfank@gmail.com" className="hover:text-white">
-                shinuirfank@gmail.com
-              </a>
-              <span className="text-white/60 text-sm">We are always looking for curious, driven people.</span>
-              <a href="mailto:shinuirfank@gmail.com" className="hover:text-white">
-                Send your resume
-              </a>
+            <div className="mt-4 text-white/70 text-sm">
+              +91 87144 48040 <br />
+              karatgroupintl@gmail.com
+            </div>
+
+            {/* Small Live Map */}
+            <div className="mt-6 rounded-xl overflow-hidden border border-white/10">
+              <iframe
+                src="https://www.google.com/maps?q=Koduvalli%20Kozhikode&output=embed"
+                width="100%"
+                height="160"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
             </div>
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-3 py-6 text-sm text-white/60">
-          <div>Copyright (c) 2026 The K Group. All Rights Reserved.</div>
-          <div>Built for long-term partnerships.</div>
+        {/* Bottom Strip */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 py-6 text-sm text-white/60">
+          <div>
+            © 2026 Karat Group International Pvt. Ltd. All rights reserved.
+          </div>
+          <div className="flex gap-6">
+            <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-white">Terms of Use</Link>
+          </div>
         </div>
+
       </div>
     </footer>
   );
 };
 
 export default Footer;
+
+
 
 
 

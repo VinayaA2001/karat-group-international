@@ -2,11 +2,11 @@ export const CompaniesList = [
   {
     name: "Tivora Electronics",
     slug: "tivora",
-    logo: "/companies/tivora.jpeg",
+    logo: "/images/Tivora.jpeg",
     category: "core",
     status: "Live",
     description:
-      "Electronics and smart solutions focused on reliability, performance, and modern design.",
+      "Electronics and smart solutions focused on reliability, performance, and modern design. 50+ employees.",
     href: "https://tivoraelectronics.com/",
   },
   {
@@ -70,4 +70,7 @@ export const CompaniesList = [
     description:
       "E-commerce solutions and storefront experiences built for scale.",
   },];
+
+
+
 

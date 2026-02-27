@@ -8,7 +8,7 @@ export default function App({ Component, pageProps }: AppProps) {
   return (
     <div>
       <Head>
-        <title>The K Group - Empowering Creative Solutions</title>
+        <title>The KARAT GROUP INTERNATIONAL- Empowering Creative Solutions</title>
         <meta
           name="description"
           content="We deliver innovative digital solutions and consulting services tailored to your business needs."
@@ -18,9 +18,9 @@ export default function App({ Component, pageProps }: AppProps) {
           name="keywords"
           content="The K Group, creative agency, tech consulting, business solutions"
         />
-        <meta name="author" content="The K Group" />
+        <meta name="author" content="The KARAT GROUP INTERNATIONAL" />
 
-        <meta property="og:title" content="The K Group - Empowering Creative Solutions" />
+        <meta property="og:title" content="The KARAT- Empowering Creative Solutions" />
         <meta
           property="og:description"
           content="We deliver innovative digital solutions and consulting services tailored to your business needs."
@@ -29,7 +29,7 @@ export default function App({ Component, pageProps }: AppProps) {
         <meta property="og:type" content="website" />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="The K Group - Empowering Creative Solutions" />
+        <meta name="twitter:title" content="The KARAT GROUP INTERNATIONAL - Empowering Creative Solutions" />
         <meta
           name="twitter:description"
           content="We deliver innovative digital solutions and consulting services tailored to your business needs."

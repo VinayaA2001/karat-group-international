@@ -8,33 +8,19 @@ const HowWeWork = () => {
     <section className="relative overflow-hidden" id="how-we-work">
       <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/slide1.webp')" }} />
       <div className="absolute inset-0 bg-gradient-to-br from-white/88 via-white/82 to-white/76" />
-      <div className="relative max-w-6xl mx-auto px-6 py-20 grid lg:grid-cols-[1.05fr,1.3fr] gap-12">
+      <div className="relative max-w-6xl mx-auto px-6 pt-10 pb-20 grid lg:grid-cols-[1.05fr,1.3fr] gap-12">
         <div>
-          <div className="section-title mb-4">WORK PROCESS</div>
-          <h2 className="text-4xl md:text-5xl font-display text-ink">
+          <div className="section-title mb-4">OUR OPERATING MODEL</div>
+          <h2 className="text-3xl md:text-4xl font-display text-ink">
             Structured Execution. Measurable Outcomes.
           </h2>
-          <p className="mt-4 text-ink/85 font-medium leading-relaxed">
-            Our engagements follow a clear operating model with defined milestones, weekly
-            checkpoints, and accountable delivery across every phase.
+          <p className="mt-4 text-ink/80 text-sm md:text-base leading-relaxed">
+            A disciplined framework with clear milestones, metrics, and accountability.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/contact" className="button-primary">
-              Start an engagement
+              Initiate Strategic Engagement
             </Link>
-            <Link href="/services" className="button-ghost">
-              View services
-            </Link>
-          </div>
-          <div className="mt-10 grid grid-cols-2 gap-4">
-            <div className="rounded-2xl border border-border bg-sand p-4">
-              <div className="text-sm text-text-secondary">Avg delivery</div>
-              <div className="text-2xl font-semibold text-ink">4-8 weeks</div>
-            </div>
-            <div className="rounded-2xl border border-border bg-sand p-4">
-              <div className="text-sm text-text-secondary">Collab touchpoints</div>
-              <div className="text-2xl font-semibold text-ink">Weekly</div>
-            </div>
           </div>
         </div>
 
@@ -71,3 +57,7 @@ const HowWeWork = () => {
 };
 
 export default HowWeWork;
+
+
+
+

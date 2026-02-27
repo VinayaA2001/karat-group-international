@@ -10,7 +10,7 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    window.location.href = `mailto:shinuirfank@gmail.com?subject=Message from ${formData.name}&body=${formData.message} (From: ${formData.email})`;
+    window.location.href = `mailto:karatgroupintl@gmail.com?subject=Message from ${formData.name}&body=${formData.message} (From: ${formData.email})`;
   };
 
   return (
@@ -64,7 +64,7 @@ export default function Contact() {
                 </a>
 
                 <a
-                  href="mailto:shinuirfank@gmail.com"
+                  href="mailto:karatgroupintl@gmail.com"
                   className="flex items-start gap-4 rounded-2xl border border-border bg-white/70 p-4 shadow-card hover:shadow-soft transition"
                 >
                   <div className="h-10 w-10 rounded-full bg-ink/10 border border-ink/20 flex items-center justify-center text-ink">
@@ -72,7 +72,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <div className="font-semibold text-ink">Email</div>
-                    <p className="text-sm text-text-secondary">shinuirfank@gmail.com</p>
+                    <p className="text-sm text-text-secondary">karatgroupintl@gmail.com</p>
                   </div>
                 </a>
               </div>
@@ -127,3 +127,4 @@ export default function Contact() {
     </div>
   );
 }
+

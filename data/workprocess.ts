@@ -1,23 +1,24 @@
 const WorkProcessList = [
-    {
-        title: "Discover",
-        description: "We listen first. Workshops, audits, and research align us on goals, audience, and constraints."
-    },
-    {
-        title: "Define",
-        description: "We shape the strategy, scope, and success metrics with a clear roadmap and priorities."
-    },
-    {
-        title: "Design",
-        description: "We craft concepts, flows, and visual systems that communicate with clarity and confidence."
-    },
-    {
-        title: "Build",
-        description: "We develop, integrate, and iterate quickly while keeping performance and quality high."
-    },
-    {
-        title: "Launch",
-        description: "We test, refine, and ship. Then we track results and optimize for impact."
-    },
-]
-export { WorkProcessList }
+  {
+    title: "Strategic Assessment",
+    description:
+      "We evaluate infrastructure, supply chain dynamics, financial structures, and operational readiness to define clear growth priorities.",
+  },
+  {
+    title: "Infrastructure & Systems Alignment",
+    description:
+      "Production systems, procurement channels, digital platforms, and governance structures are aligned for scalable execution.",
+  },
+  {
+    title: "Disciplined Execution",
+    description:
+      "Structured rollout with performance checkpoints, operational monitoring, and accountability at every stage.",
+  },
+  {
+    title: "Performance & Scale",
+    description:
+      "Continuous optimization, margin improvement, and expansion planning for long-term enterprise growth.",
+  },
+];
+
+export { WorkProcessList };

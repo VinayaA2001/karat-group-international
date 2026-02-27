@@ -17,7 +17,7 @@ const About = () => {
       <div className="relative max-w-6xl mx-auto px-6 py-24">
         <div className="grid gap-10 lg:grid-cols-[1.15fr,0.85fr] items-start">
           <div className="rounded-3xl border border-border bg-white/85 backdrop-blur p-7 md:p-9 shadow-card">
-            <div className="section-title mb-4">ABOUT</div>
+            <div className="section-title mb-4">ABOUT KARAT GROUP</div>
             <motion.h2
               className="text-4xl md:text-5xl font-display text-ink leading-tight"
               initial={{ opacity: 0, y: 70, scale: 0.98 }}
@@ -25,35 +25,52 @@ const About = () => {
               viewport={{ once: false, amount: 0.38 }}
               transition={{ duration: 0.75, ease: "easeOut", delay: 0.06 }}
             >
-              Strategic Partnership. Disciplined Delivery.
+              Building Enterprises. Scaling Industries. Creating Global Value.
             </motion.h2>
             <p className="mt-5 text-text-secondary leading-relaxed text-lg">{AboutData.about}</p>
             <p className="mt-3 text-text-secondary leading-relaxed">
-              We partner with organizations across sectors to align strategy, execution, and
-              long-term business performance.
+              We design, build, and scale businesses with disciplined execution and measurable performance frameworks.
+            </p>
+            <p className="mt-3 text-text-secondary leading-relaxed">
+              From electronics manufacturing to digital systems and distribution networks, our integrated model enables
+              operational control, speed, and sustainable growth.
+            </p>
+
+            <div className="mt-5 text-sm font-semibold text-ink">We operate across:</div>
+            <ul className="mt-3 grid gap-2 text-sm text-text-secondary sm:grid-cols-2">
+              <li>Consumer Electronics Manufacturing</li>
+              <li>OEM & Private Label Solutions</li>
+              <li>IT & Digital Infrastructure</li>
+              <li>Supply Chain & Procurement Systems</li>
+              <li>Retail & Distribution Networks</li>
+              <li>Strategic Business Support Services</li>
+            </ul>
+            <p className="mt-4 text-text-secondary leading-relaxed">
+              Our strength lies in combining production capability with strategic execution, reducing dependency and
+              increasing scalability.
             </p>
 
             <div className="mt-7 grid grid-cols-3 gap-3">
               <div className="rounded-2xl border border-border bg-sand/50 p-4">
                 <div className="text-2xl font-semibold text-ink leading-none">7+</div>
-                <div className="mt-1 text-sm text-text-secondary">Industries</div>
+                <div className="mt-1 text-sm text-text-secondary">Industry Verticals</div>
               </div>
               <div className="rounded-2xl border border-border bg-sand/50 p-4">
                 <div className="text-2xl font-semibold text-ink leading-none">20+</div>
-                <div className="mt-1 text-sm text-text-secondary">Projects</div>
+                <div className="mt-1 text-sm text-text-secondary">Projects Executed</div>
               </div>
               <div className="rounded-2xl border border-border bg-sand/50 p-4">
                 <div className="text-2xl font-semibold text-ink leading-none">4-8</div>
-                <div className="mt-1 text-sm text-text-secondary">Weeks avg</div>
+                <div className="mt-1 text-sm text-text-secondary">Weeks Deployment Cycle</div>
               </div>
             </div>
 
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/contact" className="button-primary">
-                Schedule a consultation
+                Start a Strategic Discussion
               </Link>
               <Link href="/services" className="button-ghost">
-                View services
+                Explore Capabilities
               </Link>
             </div>
           </div>
@@ -84,7 +101,7 @@ const About = () => {
                 <div className="h-10 w-10 rounded-full bg-ink/10 border border-ink/20 flex items-center justify-center">
                   <FaHandHoldingHeart className="text-ink" />
                 </div>
-                <div className="text-lg font-semibold text-ink">Values</div>
+                <div className="text-lg font-semibold text-ink">Core Principles</div>
               </div>
               <p className="text-sm text-text-secondary leading-relaxed">{AboutData.values.desc}</p>
               <div className="mt-4 flex flex-wrap gap-2">
