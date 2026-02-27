@@ -13,11 +13,11 @@ const Hero = () => {
       <div className="absolute -top-24 right-0 h-80 w-80 rounded-full bg-accent/15 blur-3xl" />
       <div className="absolute -bottom-32 left-0 h-80 w-80 rounded-full bg-accent-2/15 blur-3xl" />
 
-      <div className="relative max-w-6xl mx-auto px-3 sm:px-5 pt-2 pb-2 sm:pt-4 sm:pb-4">
-        <div className="max-w-[13rem] sm:max-w-xs">
+      <div className="relative max-w-6xl mx-auto px-6 pt-24 pb-24">
+        <div className="max-w-3xl">
           <div className="hero-text-panel">
             <motion.div
-              className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[7px] sm:text-[8px] font-semibold tracking-[0.3em] text-white/85 hero-text-shadow"
+              className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-[0.3em] text-white/85 hero-text-shadow"
               initial={{ opacity: 0, y: 40, scale: 0.98 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.38 }}
@@ -27,7 +27,7 @@ const Hero = () => {
             </motion.div>
 
             <motion.h1
-              className="mt-2 text-xs sm:text-base md:text-lg lg:text-xl font-display text-white leading-tight hero-text-shadow"
+              className="mt-5 text-4xl md:text-5xl lg:text-6xl font-display text-white leading-[1.05] hero-text-shadow"
               initial={{ opacity: 0, y: 50, scale: 0.98 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.38 }}
@@ -37,7 +37,7 @@ const Hero = () => {
             </motion.h1>
 
             <motion.p
-              className="mt-1 text-[9px] sm:text-[10px] text-white/90 leading-relaxed hero-text-shadow"
+              className="mt-6 text-base md:text-lg text-white/90 leading-relaxed hero-text-shadow"
               initial={{ opacity: 0, y: 50, scale: 0.98 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.38 }}
@@ -48,22 +48,22 @@ const Hero = () => {
             </motion.p>
 
             <motion.div
-              className="mt-2 flex flex-wrap gap-1"
+              className="mt-8 flex flex-wrap gap-3"
               initial={{ opacity: 0, y: 50, scale: 0.98 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.38 }}
               transition={{ duration: 0.75, ease: "easeOut", delay: 0.28 }}
             >
-              <Link href="/companies" className="button-ghost text-xs sm:text-sm px-2 py-0.5">
+              <Link href="/companies" className="button-ghost">
                 Explore Our Verticals
               </Link>
-              <Link href="/contact" className="button-primary text-xs sm:text-sm px-2 py-0.5">
+              <Link href="/contact" className="button-primary">
                 Start a Strategic Discussion
               </Link>
             </motion.div>
 
             <motion.div
-              className="mt-4 hidden sm:block overflow-hidden rounded-2xl border border-white/10 bg-ink/55 backdrop-blur"
+              className="mt-12 overflow-hidden rounded-2xl border border-white/10 bg-ink/55 backdrop-blur"
               initial={{ opacity: 0, y: 50, scale: 0.98 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false, amount: 0.38 }}
@@ -101,7 +101,3 @@ const Hero = () => {
 };
 
 export default Hero;
-
-
-
-
